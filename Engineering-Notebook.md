@@ -1,2 +1,2 @@
 # Engineering Notebook
-This page contains the [engineering notebook](https://docs.google.com/presentation/d/1lVZm1gOwhvfB8vbogqi61Mr2YdQpXm7SuqVVpXvMAC8/edit?usp=sharing), to be used for not just documentation about the code, but also used for storing documentation about the engineering and design of the robot.
+This page contains the [engineering notebook](https://docs.google.com/presentation/d/1DiLOl5G94e58-nmvM03cjuXouy6v59Hi34-acVs6Tx8/edit?usp=sharing), to be used for not just documentation about the code, but also used for storing documentation about the engineering and design of the robot.
